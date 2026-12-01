@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как работает ChatGPT — карта курса</title>
+<meta name="description" content="Сверху ChatGPT выглядит просто — окошко, которое отвечает на любой вопрос. А что под водой? Карта курса «Лучший в IT. Как работает ChatGPT».">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Как работает ChatGPT — карта курса">
+<meta property="og:description" content="Сверху ChatGPT выглядит просто — окошко, которое отвечает на любой вопрос. А что под водой? Карта курса «Лучший в IT. Как работает ChatGPT».">
+<meta property="og:url" content="https://malekbest.github.io/gpt/">
+<meta property="og:image" content="https://malekbest.github.io/gpt/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#1b2a39">
+<link rel="preload" href="night.jpg" as="image">
+<style>
+/* manrope-cyrillic-400-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/manrope-cyrillic-400-normal.woff2) format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* manrope-latin-400-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/manrope-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* manrope-cyrillic-500-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/manrope-cyrillic-500-normal.woff2) format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* manrope-latin-500-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/manrope-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* manrope-cyrillic-600-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src:url(fonts/manrope-cyrillic-600-normal.woff2) format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* manrope-latin-600-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src:url(fonts/manrope-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* manrope-cyrillic-700-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/manrope-cyrillic-700-normal.woff2) format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* manrope-latin-700-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/manrope-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* manrope-cyrillic-800-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src:url(fonts/manrope-cyrillic-800-normal.woff2) format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* manrope-latin-800-normal */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src:url(fonts/manrope-latin-800-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face{font-family:'Unbounded K';font-style:normal;font-display:swap;font-weight:700;src:url(fonts/unbounded-k-cyrillic-700.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:'Unbounded K';font-style:normal;font-display:swap;font-weight:700;src:url(fonts/unbounded-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+/* Карта курса «Как работает ChatGPT»: айсберг ночью, четыре этажа = четыре части.
+   Широко: сцена слева, справа текст в два тона — над «линией воды» суть части, под ней «Ты узнаешь».
+   Линия воды одна для всех частей, блок текста стоит по центру. Узко: сцена во всю ширину, карточка выезжает снизу.
+   Две раскладки в две колонки: обычная (курс от 660 px — картинка целиком) и компактная (уже 660 и всё промо:
+   у картинки подрезаны пустые края, батискаф и подписи подвинуты внутрь). Узко — телефонный вид.
+   Открыта не в рамке (по ссылке) — во всё окно, без скруглений, на большом экране всё пропорционально крупнее. */
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:transparent}
+body{color:#eef3f7;font:16px/1.5 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+html.alone,html.alone body{background:#0b1825;overscroll-behavior:none}
+html.alone #stage{border-radius:0}
+#stage{position:fixed;inset:0;overflow:hidden;border-radius:24px;isolation:isolate;
+  background:linear-gradient(180deg,#0b1825 0%,#0b1825 56%,#071019 90%,#060e16 100%)}
+#stage.narrow{background:linear-gradient(180deg,#1e2d3c 0%,#142a3c 24%,#082233 38%,#03101c 60%,#01080f 80%,#01060c 100%)}
+#sky{position:absolute;left:0;right:0;top:0;height:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,#1c2c3c 0%,#15283b 35%,#13263a 100%)}
+#stage.narrow #sky{display:none}
+
+#scene{position:absolute;overflow:hidden;background:#02070d;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;opacity:0;transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1);
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - var(--rf,24px)),transparent),linear-gradient(180deg,transparent,#000 20px,#000 calc(100% - 36px),transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,#000 calc(100% - var(--rf,24px)),transparent),linear-gradient(180deg,transparent,#000 20px,#000 calc(100% - 36px),transparent);
+  mask-composite:intersect}
+#stage.narrow #scene{-webkit-mask-image:linear-gradient(180deg,transparent,#000 14px,#000 calc(100% - 26px),transparent);
+  mask-image:linear-gradient(180deg,transparent,#000 14px,#000 calc(100% - 26px),transparent)}
+#scene.ready{opacity:1}
+#world{position:absolute;left:0;top:0;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform}
+#nightImg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#lights{position:absolute;inset:0;pointer-events:none}
+/* широкое окно: слева от картинки поле — левый край картинки растворяется в фоне (подписи над ней остаются чёткими) */
+#nightImg,#lights{-webkit-mask-image:linear-gradient(90deg,transparent var(--lf0,0px),#000 var(--lf1,0px));mask-image:linear-gradient(90deg,transparent var(--lf0,0px),#000 var(--lf1,0px))}
+.fl{position:absolute;overflow:hidden;pointer-events:none;opacity:0;will-change:opacity;transition:opacity .9s cubic-bezier(.45,0,.55,1)}
+.fl.on{opacity:1;transition:opacity .55s cubic-bezier(.22,.61,.36,1)}
+.fl>img{position:absolute;display:block;max-width:none}
+.vid{position:absolute;object-fit:fill;opacity:0;transition:opacity .25s;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.vid.top{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,#000,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,#000,#000 88%,transparent)}
+.vid.on{opacity:1}
+#beam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#motes{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.mote{position:absolute;border-radius:50%;background:rgba(210,236,255,.7);opacity:0;animation:drift var(--d) linear var(--dl) infinite}
+@keyframes drift{0%{transform:translate(0,0);opacity:0}15%{opacity:var(--o)}85%{opacity:var(--o)}to{transform:translate(var(--dx),-70px);opacity:0}}
+#bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bub{position:absolute;border-radius:50%;border:1.5px solid rgba(225,246,255,.8);background:rgba(225,246,255,.12);animation:rise var(--d,1.5s) ease-out forwards}
+@keyframes rise{to{transform:translate(var(--dx,0),-90px);opacity:0}}
+#sub{position:absolute;left:0;top:0;pointer-events:none;will-change:transform}
+#sub picture,#sub img{position:absolute;inset:0;width:100%;height:100%;display:block}
+#subArt{position:absolute;inset:0;transform-origin:50% 60%}
+#here{position:absolute;left:50%;bottom:100%;margin-bottom:2px;transform:translateX(-50%);background:#ff6b5a;color:#fff;font:700 calc(13px*var(--k,1))/1 Manrope,system-ui,sans-serif;padding:.54em .77em;border-radius:999px;white-space:nowrap;opacity:0;transition:opacity .35s}
+#sub.home #here{opacity:1}
+#stage.side #here{transform:translateX(-60%)}   /* две колонки: «ты здесь» чуть левее, мимо растушёвки правого края */
+.lab{position:absolute;left:var(--labl,2.5%);display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;max-width:var(--labw,30%);padding:7px 9px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(2,10,18,.74);color:#eaf7ff;font:var(--lf,13px)/1.2 Manrope,system-ui,sans-serif;text-align:left;cursor:pointer;transition:background .3s,border-color .3s}
+.lab{min-width:min-content}
+/* «125 тестов и заданий» — по центру под вопросами, чуть левее середины колонки (там визуальный центр списка) */
+#card .ts{text-align:center;padding-right:1.6em}
+#stage.side .lab{padding:.5em .7em;border-radius:.95em;min-height:0;max-width:none}
+#stage.compact #card h3{font-size:1.25em}
+.lab b{font-weight:700}
+.lab span{opacity:.75}
+.lab:hover,.lab:focus-visible{border-color:rgba(255,255,255,.7);outline:none}
+.lab.on{background:#ff6b5a;border-color:#ff6b5a;color:#fff}
+.lab.on span{opacity:.9}
+#stage.narrow .lab{transition:background .3s,border-color .3s,opacity .25s}
+#stage.narrow .lab.under{opacity:0;pointer-events:none}
+#hint{position:absolute;left:50%;top:0;z-index:2;transform:translateX(-50%);background:rgba(2,10,18,.85);color:#eaf7ff;font:600 calc(13px*var(--k,1))/1 Manrope,system-ui,sans-serif;padding:.85em 1.15em;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+#hint.gone{opacity:0}
+
+/* текст части */
+#card{z-index:1}
+#cTop,#cBot{display:flow-root}
+#stage.side #card{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .6s}
+#stage.side.ready #card{opacity:1}
+#stage.side #cTop,#stage.side #cBot{position:absolute;pointer-events:auto}
+#stage.narrow #card{position:absolute;left:10px;right:10px;bottom:10px;max-height:68%;overflow:auto;overscroll-behavior:auto;border-radius:20px;background:#0b1825;box-shadow:0 -6px 40px rgba(0,8,16,.5);font-size:15px;transition:opacity .25s,transform .25s}
+#stage.narrow #card.hide{opacity:0;transform:translateY(24px);pointer-events:none}
+#stage.narrow #card:after{content:"";position:sticky;bottom:0;display:block;height:52px;margin-top:-52px;pointer-events:none;background:linear-gradient(180deg,rgba(5,12,20,0),rgba(5,12,20,.55) 55%,rgba(5,12,20,.92));opacity:0;transition:opacity .3s}
+#stage.narrow #card.more:after{opacity:1}
+#stage.narrow #cTop{background:#13263a;padding:18px 20px 16px}
+#stage.narrow #cBot{padding:14px 20px 18px}
+#stage.narrow #cBot:empty{display:none}
+#stage.narrow #cTop h3{padding-right:0px}
+/* крестик на телефоне: крупный светлый круг в строке «Часть N», при прокрутке текста остаётся в углу */
+#stage.narrow #cTop{padding-top:22px}
+#x{position:sticky;top:4px;z-index:2;display:none;width:42px;height:42px;margin:4px 8px -46px auto;padding:0;border:1px solid rgba(255,255,255,.24);border-radius:50%;background:#26405a;color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,8,16,.4);-webkit-tap-highlight-color:transparent}
+#x svg{display:block;width:18px;height:18px;margin:auto;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+#x:hover,#x:active{background:#31506e}
+#x:focus-visible{outline:2px solid #ff6b5a;outline-offset:2px}
+#stage.narrow #x{display:block}
+.k{margin:0 0 .5625em;font-weight:700;font-size:1em;line-height:1;color:#ff7a69}
+#card h3{margin:0;font:700 1.375em/1.15 'Unbounded K',system-ui,sans-serif;letter-spacing:-.012em;color:#f4f8fb;text-wrap:balance}
+.lead{margin:.8em 0 0;font-weight:700;font-size:1.09375em;line-height:1.4;color:#fff;text-wrap:pretty}
+.p{margin:.774em 0 0;font-weight:500;font-size:.96875em;line-height:1.55;color:#d3dde6;text-wrap:pretty}
+.qh{margin:0 0 .667em;font-weight:700;font-size:.9375em;line-height:1;color:#f4f8fb}
+.q{list-style:none;margin:0;padding:0;display:grid;gap:.5em}
+.q li{position:relative;padding-left:1.4em;font-weight:600;font-size:.9375em;line-height:1.45;color:#eef3f7;text-wrap:pretty}
+.q li:before{content:"—";position:absolute;left:0;top:0;color:#ffc46b}
+.ts{margin:1.143em 0 0;font-weight:600;font-size:.875em;line-height:1;color:#8fa3b5}
+.ts b{color:#eef3f7;font-weight:800}
+.swap{animation:swap .34s cubic-bezier(.2,.7,.2,1)}
+@keyframes swap{from{opacity:0;transform:translateY(5px)}}
+#meas{position:absolute;left:-10000px;top:0;visibility:hidden;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.swap{animation:none}.bub,.mote{display:none}#world,#scene{transition:none}.fl,.fl.on{transition-duration:.01s}}
+</style>
+</head>
+<body>
+<div id="stage">
+<div id="sky"></div>
+<div id="scene" aria-label="Карта курса: айсберг, четыре части">
+<div id="world">
+<img id="nightImg" src="night.jpg" alt="" draggable="false">
+<div id="lights"></div>
+<div id="motes"></div>
+<svg id="beam" viewBox="0 0 1344 1800" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="gb1" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff6dc" stop-opacity=".62"/><stop offset=".55" stop-color="#fff2cf" stop-opacity=".2"/><stop offset="1" stop-color="#fff2cf" stop-opacity="0"/></linearGradient>
+<linearGradient id="gb2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffeec4" stop-opacity=".28"/><stop offset="1" stop-color="#ffeec4" stop-opacity="0"/></linearGradient>
+<radialGradient id="gf"><stop offset="0" stop-color="#fffbe9" stop-opacity=".95"/><stop offset=".35" stop-color="#fff2c4" stop-opacity=".55"/><stop offset="1" stop-color="#fff2c4" stop-opacity="0"/></radialGradient>
+</defs>
+<path id="cone2" fill="url(#gb2)"/>
+<path id="cone1" fill="url(#gb1)"/>
+<circle id="flare" r="34" fill="url(#gf)"/>
+</svg>
+<div id="bubbles"></div>
+<div id="sub"><span id="here">ты здесь</span><div id="subArt"><picture><source srcset="malek.webp" type="image/webp"><img src="malek.png" alt="" draggable="false"></picture></div></div>
+<button class="lab" data-z="0" style="top:3%" aria-pressed="false"><b>Предисловие <br>к курсу</b></button>
+<button class="lab" data-z="1" style="top:33.5%" aria-pressed="false"><b>Как Вахтёр <br>устроен</b><span>главы 1–8</span></button>
+<button class="lab" data-z="2" style="top:54.5%" aria-pressed="false"><b>Как Вахтёр <br>создаётся</b><span>главы 9–14</span></button>
+<button class="lab" data-z="3" style="top:76%" aria-pressed="false"><b>Как Вахтёр <br>обучается</b><span>главы 15–19</span></button>
+</div>
+</div>
+<div id="hint">Наведи на любую глубину</div>
+<article id="card" aria-live="polite"><button id="x" type="button" aria-label="Свернуть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="cTop"></div><div id="cBot"></div><div id="meas" aria-hidden="true"></div></article>
+</div>
+<script>
+{
+// тексты частей: верх — суть (над линией воды), низ — «Ты узнаешь» и число заданий
+const D=[{"top": "<p class=\"k\">Часть 1</p><h3>Предисловие к курсу</h3><p class=\"lead\">Сверху ChatGPT выглядит просто:<br>Окошко, которое отвечает на любой вопрос.</p><p class=\"p\">Пока ты на поверхности — вместе со всеми.<br>А что под водой — магия?<br>Нырнём глубже?</p>", "bot": "", "tn": "<p class=\"k\">Часть 1</p><h3>Предисловие к курсу</h3><p class=\"lead\">Сверху ChatGPT выглядит просто:<br>Окошко, которое отвечает на любой вопрос.</p><p class=\"p\">Пока ты на поверхности — вместе со всеми.<br>А что под водой — магия?<br>Нырнём глубже?</p>", "bn": ""}, {"top": "<p class=\"k\">Часть 2</p><h3>Как Вахтёр устроен</h3><p class=\"lead\">Внутри ChatGPT — миллионы нейронов.<br>И каждый считает как пятиклассник.</p><p class=\"p\">Умножил, сложил, сравнил. Всё.</p><p class=\"p\">Мы возьмём один нейрон — и разберём по винтикам.</p><p class=\"p\">Поймёшь одного — поймёшь всех.</p>", "bot": "<p class=\"qh\">Ты узнаешь</p><ul class=\"q\"><li>Как нейронка видит котика, если понимает только числа?</li><li>Почему 99% у нейронки ещё ничего не гарантируют?</li><li>Почему про нейронку нельзя сказать, что она подумала?</li></ul><p class=\"ts\"><b>125</b> тестов и заданий</p>", "tn": "<p class=\"k\">Часть 2</p><h3>Как Вахтёр устроен</h3><p class=\"lead\">Внутри ChatGPT — миллионы нейронов.<br>И каждый считает как пятиклассник.</p><p class=\"p\">Умножил, сложил, сравнил. Всё.</p><p class=\"p\">Мы возьмём один нейрон — и разберём по винтикам.</p><p class=\"p\">Поймёшь одного — поймёшь всех.</p>", "bn": "<p class=\"qh\">Ты узнаешь</p><ul class=\"q\"><li>Как нейронка видит котика, если понимает только числа?</li><li>Почему 99% у нейронки ещё ничего не гарантируют?</li><li>Почему про нейронку нельзя сказать, что она подумала?</li></ul><p class=\"ts\"><b>125</b> тестов и заданий</p>"}, {"top": "<p class=\"k\">Часть 3</p><h3>Как Вахтёр создаётся</h3><p class=\"lead\">Собрать нейронку — 10 минут.<br>Добыть для неё учебник — в сто раз сложнее.</p><p class=\"p\">Собрали, включили — а она ничего не умеет:<br>Настройки-то у неё случайные.</p><p class=\"p\">Всему её научит учебник — тысячи примеров с правильными ответами.</p><p class=\"p\">Но где его взять?<br>И кто пишет в нём ответы?</p>", "bot": "<p class=\"qh\">Ты узнаешь</p><ul class=\"q\"><li>Зачем ты на самом деле искал светофоры в капче?</li><li>Как по модели телефона угадать, заплатит ли человек за диван?</li><li>Почему ChatGPT говорит правдоподобно, а не правду?</li></ul><p class=\"ts\"><b>102</b> теста и задания</p>", "tn": "<p class=\"k\">Часть 3</p><h3>Как Вахтёр создаётся</h3><p class=\"lead\">Собрать нейронку — 10 минут.<br>Добыть для неё учебник — в сто раз сложнее.</p><p class=\"p\">Собрали, включили — а она ничего не умеет:<br>Настройки-то у неё случайные.</p><p class=\"p\">Всему её научит учебник — тысячи примеров с правильными ответами.</p><p class=\"p\">Но где его взять?<br>И кто пишет в нём ответы?</p>", "bn": "<p class=\"qh\">Ты узнаешь</p><ul class=\"q\"><li>Зачем ты на самом деле искал светофоры в капче?</li><li>Как по модели телефона угадать, заплатит ли человек за диван?</li><li>Почему ChatGPT говорит правдоподобно, а не правду?</li></ul><p class=\"ts\"><b>102</b> теста и задания</p>"}, {"top": "<p class=\"k\">Часть 4</p><h3>Как Вахтёр обучается</h3><p class=\"lead\">Нейронка учится не по наитию, а по промаху.</p><p class=\"p\">Как ты в баскетболе:<br>Перекинул — бросаешь мягче,<br>недокинул — сильнее.</p><p class=\"p\">Нейронка учится так же:<br>Промахнулась — подкрутила настройки.</p><p class=\"p\">И так тысячи бросков.<br>А в конце — экзамен на незнакомых примерах.<br>Списать не выйдет)</p>", "bot": "<p class=\"qh\">Ты узнаешь</p><ul class=\"q\"><li>Почему ChatGPT скорее соврёт, чем скажет «не знаю»?</li><li>Почему часть спама нарочно пропускают во входящие?</li><li>Почему ChatGPT знает столицу Франции, но может уверенно наврать про твою поликлинику?</li></ul><p class=\"ts\"><b>76</b> тестов и заданий</p>", "tn": "<p class=\"k\">Часть 4</p><h3>Как Вахтёр обучается</h3><p class=\"lead\">Нейронка учится не по наитию, а по промаху.</p><p class=\"p\">Как ты в баскетболе:<br>Перекинул — бросаешь мягче,<br>недокинул — сильнее.</p><p class=\"p\">Нейронка учится так же:<br>Промахнулась — подкрутила настройки.</p><p class=\"p\">И так тысячи бросков.<br>А в конце — экзамен на незнакомых примерах.<br>Списать не выйдет)</p>", "bn": "<p class=\"qh\">Ты узнаешь</p><ul class=\"q\"><li>Почему ChatGPT скорее соврёт, чем скажет «не знаю»?</li><li>Почему часть спама нарочно пропускают во входящие?</li><li>Почему ChatGPT знает столицу Франции, но может уверенно наврать про твою поликлинику?</li></ul><p class=\"ts\"><b>76</b> тестов и заданий</p>"}];
+const AR=1344/1800,SWF=.19,SAR=520/420,LAMP=[.095,.405],PROP=[.97,.62];
+// батискаф: на телефоне и в обычной раскладке — у правого края картинки; в компактной правый край подрезан — ближе к айсбергу
+const A_PHONE=[[.87,.227],[.87,.39],[.87,.60],[.87,.83]];
+let A_SIDE=A_PHONE.map(a=>a.slice());
+let A=A_PHONE;
+const FOCUS=[[.50,.10],[.50,.40],[.51,.62],[.56,.80]];
+const B=[.25,.495,.695];
+const VD=[{s:'z0.mp4',l:.20833,t:.0001,w:.58333,h:.28207,top:1},{s:'z1.mp4',l:.25833,t:.26973,w:.49722,h:.2323},{s:'z2.mp4',l:.20278,t:.49581,w:.6,h:.20326},{s:'z3.mp4',l:.20278,t:.68247,w:.60833,h:.25926}];
+// light boxes: an oval around the screen and the people on top, a soft-edged box around each cave
+const FL=[{l:.04,t:-.045,w:.92,h:.35},{l:.04,t:.255,w:.92,h:.255},{l:.04,t:.47,w:.92,h:.245},{l:.04,t:.665,w:.92,h:.285}];
+const SOFT='#000 56%,rgba(0,0,0,.84) 67%,rgba(0,0,0,.5) 78%,rgba(0,0,0,.16) 89%,transparent';
+const edge=(d,f)=>`linear-gradient(${d},transparent,rgba(0,0,0,.16) ${f/4}%,rgba(0,0,0,.5) ${f/2}%,rgba(0,0,0,.84) ${f*3/4}%,#000 ${f}%,#000 ${100-f}%,rgba(0,0,0,.84) ${100-f*3/4}%,rgba(0,0,0,.5) ${100-f/2}%,rgba(0,0,0,.16) ${100-f/4}%,transparent)`;
+// layout: gap between scene and text, right padding, min margins, space around the water line
+// две колонки от SIDEMIN; от NORMALMIN — обычная раскладка (картинка целиком), уже — компактная (края картинки подрезаны:
+// не больше crop ширины, из неё доля cropl — слева, там только вода)
+const MV=12,PADS=18,COLMAX=400,SIDEMIN=580,NORMALMIN=660;
+const PN={gap:6,right:22,minm:24,colmin:330,crop:0,cropl:0,subx:.87,rf:24,lab4:'76%',desk:true};
+const PC={gap:22,right:16,minm:20,colmin:310,crop:0.2,cropl:0.47,subx:0.785,rf:18,lab4:'80%',desk:false};
+if(window.self===window.top)document.documentElement.classList.add('alone');
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const pc=x=>(x*100).toFixed(4)+'%';
+const zoneOf=y=>y<B[0]?0:y<B[1]?1:y<B[2]?2:3;
+const lampAt=i=>[A[i][0]+SWF*(LAMP[0]-.5),A[i][1]+SWF*SAR*AR*(LAMP[1]-.5)];
+const stage=$('#stage'),sky=$('#sky'),scene=$('#scene'),world=$('#world'),sub=$('#sub'),art=$('#subArt'),card=$('#card'),cTop=$('#cTop'),cBot=$('#cBot'),meas=$('#meas'),hint=$('#hint'),bubs=$('#bubbles'),motes=$('#motes');
+const cone1=$('#cone1'),cone2=$('#cone2'),flare=$('#flare'),gb1=$('#gb1'),gb2=$('#gb2');
+const labs=[...document.querySelectorAll('.lab')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+const lights=FL.map((f,i)=>{
+const c=document.createElement('div');c.className='fl';
+Object.assign(c.style,{left:pc(f.l),top:pc(f.t),width:pc(f.w),height:pc(f.h)});
+const m=i?[edge('90deg',16),edge('180deg',14)]:[`radial-gradient(50% 50% at 50% 50%,${SOFT})`];
+const mi=m.join(',');
+c.style.setProperty('-webkit-mask-image',mi);c.style.setProperty('mask-image',mi);
+if(m.length>1){c.style.setProperty('-webkit-mask-composite','source-in');c.style.setProperty('mask-composite','intersect');}
+const im=document.createElement('img');im.src='base.jpg';im.alt='';im.draggable=false;
+Object.assign(im.style,{left:pc(-f.l/f.w),top:pc(-f.t/f.h),width:pc(1/f.w),height:pc(1/f.h)});
+const d=VD[i],v=document.createElement('video');
+v.className='vid'+(d.top?' top':'');v.muted=true;v.defaultMuted=true;v.playsInline=true;v.preload='auto';
+['muted','playsinline','disablepictureinpicture','disableremoteplayback'].forEach(a=>v.setAttribute(a,''));v.src=d.s;
+Object.assign(v.style,{left:pc((d.l-f.l)/f.w),top:pc((d.t-f.t)/f.h),width:pc(d.w/f.w),height:pc(d.h/f.h)});
+c.append(im,v);$('#lights').appendChild(c);
+return{c,v};
+});
+let W=1,H=1,SL=0,ST=0,VW=1,VH=1,WV=1,CL=0,K=1,P=PN,compact=false,side=false,zone=-1,open=false,last=0,lastB=0,tour=null,tourZone=-1,used=false,lit=-1,litAt=0,fb=0,unlocked=false,ready=false;
+const want=[0,0,0,0],vStarted=[0,0,0,0],stopT=[0,0,0,0],fadeT=[0,0,0,0];
+const pos={x:A[0][0],y:A[0][1]},tgt={x:A[0][0],y:A[0][1]},be={x:FOCUS[0][0],y:FOCUS[0][1]};
+function mark(i){labs.forEach((b,k)=>{const on=k===i;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});}
+function render(i){
+const d=D[i],dk=side&&P.desk;cTop.innerHTML=dk?d.top:d.tn;cBot.innerHTML=dk?d.bot:d.bn;   // узкая колонка и телефон — свой набор неразрывных пробелов
+if(!side)card.scrollTop=0;      // на телефоне новая часть открывается с начала
+if(!reduce)for(const el of[cTop,cBot]){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap');}
+}
+function showV(i){if(lit===i&&want[i])lights[i].v.classList.add('on');}
+function playV(i,again){
+if(lit!==i||tour)return;
+const v=lights[i].v;
+if(want[i]&&!again&&!v.paused)return;
+want[i]=1;clearTimeout(fadeT[i]);
+const run=()=>{if(lit!==i||!want[i])return;v.addEventListener(v.paused?'playing':'seeked',()=>showV(i),{once:true});try{v.currentTime=0;}catch(e){}const p=v.play();if(p)p.catch(()=>{});};
+if(v.classList.contains('on')){v.classList.remove('on');fadeT[i]=setTimeout(run,260);}else run();
+}
+function stopV(i){const v=lights[i].v;want[i]=0;clearTimeout(fadeT[i]);v.pause();try{v.currentTime=0;}catch(e){}v.classList.remove('on');}
+function light(i){
+if(i===lit)return;
+const prev=lit;lit=i;litAt=performance.now();
+if(prev>=0){lights[prev].c.classList.remove('on');clearTimeout(stopT[prev]);stopT[prev]=setTimeout(()=>{if(lit===prev)return;stopV(prev);},1000);}
+if(i>=0){clearTimeout(stopT[i]);vStarted[i]=0;fb=1;lights[i].c.classList.add('on');}
+}
+// всё, что зависит от шрифта, меряем на невидимой копии: высоту сути и высоту «Ты узнаешь» у всех четырёх частей
+function measure(C,fs){
+meas.style.width=C+'px';meas.style.fontSize=fs+'px';
+let T=0,Bh=0;
+for(const d of D){meas.innerHTML=P.desk?`<div>${d.top}</div><div>${d.bot}</div>`:`<div>${d.tn}</div><div>${d.bn}</div>`;const[a,b]=meas.children;a.style.display=b.style.display='flow-root';T=Math.max(T,a.offsetHeight);Bh=Math.max(Bh,b.offsetHeight);}
+meas.innerHTML='';
+return{T,B:Bh,p:PADS*fs/16};
+}
+function layout(){
+VW=document.documentElement.clientWidth;VH=document.documentElement.clientHeight;
+const was=side,wasP=P;side=VW>=SIDEMIN&&VH>=440;compact=side&&VW<NORMALMIN;P=compact?PC:PN;
+// открыта по ссылке на большом экране — всё пропорционально крупнее (как в рамке 760 × 640, только больше)
+K=document.documentElement.classList.contains('alone')?clamp(Math.min(VH/640,VW/760),1,1.35):1;
+stage.style.setProperty('--k',K.toFixed(3));
+stage.classList.toggle('side',side);stage.classList.toggle('narrow',!side);stage.classList.toggle('compact',compact);
+labs[3].style.top=P.lab4;
+if(side){
+// шрифт: 16 px, а если самая длинная часть не влезает по высоте — на полпикселя меньше; колонка сужается вместе со шрифтом,
+// чтобы переносы оставались те же, а картинка росла
+const gap=P.gap*K,right=P.right*K,mv=MV*K,minm=P.minm*K,cmax=Math.round(COLMAX*K);
+let fs=Math.floor(16*K*2)/2,C,w,m,extra;
+for(;;){
+C=clamp(Math.round(VW*.47*fs/16),Math.round(P.colmin*fs/16),cmax);
+w=Math.min(VW-gap-C-right,(VH-2*mv)*AR);   // видимая ширина сцены
+extra=VW-(w+gap+C+right);
+if(extra>0){const add=Math.min(extra,cmax-C);C+=add;extra-=add;}
+m=measure(C,fs);
+if(m.T+m.B+2*m.p<=VH-2*minm||fs<=13)break;
+fs-=.5;
+}
+// компактная: места мало — картинку делаем выше, а пустые края (до P.crop ширины) уходят за рамку; обычная — подрезки нет
+WV=w;H=Math.min(VH-2*mv,w/(AR*(1-P.crop)));W=Math.max(w,H*AR);H=W/AR;CL=(W-w)*P.cropl;
+SL=Math.max(0,Math.floor(extra/2));ST=(VH-H)/2;A=A_SIDE;
+// одна линия воды на все части: самый высокий верх и самый высокий низ вместе — ровно по центру
+const top=Math.max(minm,(VH-(m.T+m.B+2*m.p))/2),S=Math.round(top+m.T+m.p),colL=Math.round(SL+WV+gap);   // колонка — от видимого края сцены
+card.style.fontSize=fs+'px';
+cTop.style.cssText=`left:${colL}px;width:${C}px;bottom:${Math.round(VH-S+m.p)}px`;
+cBot.style.cssText=`left:${colL}px;width:${C}px;top:${Math.round(S+m.p)}px`;
+sky.style.height=S+'px';
+open=true;card.classList.remove('hide');
+stage.dataset.layout=JSON.stringify({mode:compact?'compact':'normal',K:+K.toFixed(3),C,colL,S,fs,W:Math.round(W),WV:Math.round(WV),crop:+((W-WV)/W).toFixed(3),H:Math.round(H),ST:Math.round(ST),T:m.T,B:m.B});
+}else{
+let h=VH,w=h*AR;if(w>VW){w=VW;h=w/AR;}
+W=w;H=h;ST=(VH-h)/2;SL=(VW-w)/2;WV=w;CL=0;A=A_PHONE;
+card.style.fontSize=(VW>=320?16:15)+'px';cTop.style.cssText='';cBot.style.cssText='';
+if(!open)card.classList.add('hide');
+stage.dataset.layout='{}';
+}
+Object.assign(scene.style,{width:WV+'px',height:H+'px',left:SL+'px',top:ST+'px'});
+scene.style.setProperty('--lf',(side?clamp(W/30,10.5,11.7*K):clamp(W/27,11,13)).toFixed(2)+'px');   // две колонки: подписи на ~10% мельче телефонных
+scene.style.setProperty('--rf',Math.max(side?P.rf:24,Math.round(WV*.06))+'px');   // компактная: растушёвка правого края уже — батискаф не бледнеет
+// слева от картинки есть поле (широкое окно) — левый край картинки растворяется, а не обрывается прямоугольником
+{const f=side&&SL>1?Math.round(Math.min(SL,48*K)):0;world.style.setProperty('--lf0',(f?CL:0)+'px');world.style.setProperty('--lf1',(f?CL+f:0)+'px');}
+if(side){
+  // подпись 4-го этажа не должна закрывать Вахтёра: его тело начинается на 36% ширины картинки.
+  // Поэтому слева режем не больше, чем позволяет его место; остаток подрезки уходит вправо,
+  // а батискаф сдвигается внутрь ровно настолько, чтобы целиком оставаться в кадре.
+  const lw=labs[3]?labs[3].offsetWidth:0;
+  CL=Math.max(0,Math.min(CL,.36*W-(WV*.025+lw)-6));
+  const sx=Math.min(P.subx,(WV-6+CL)/W-.095);
+  A_SIDE=A_SIDE.map(a=>[sx,a[1]]);A=A_SIDE;tgt.x=sx;if(was!==side||wasP!==P)pos.x=sx;
+  // картинка шире окна сцены, края за рамкой; подписи — от видимого левого края
+  Object.assign(world.style,{width:W+'px',height:H+'px',left:(-CL)+'px'});
+  scene.style.setProperty('--labl',(CL+WV*.025).toFixed(1)+'px');scene.style.removeProperty('--labw');
+}else{
+  // телефон — картинка целиком, как в курсе (те же проценты)
+  Object.assign(world.style,{width:'',height:'',left:''});scene.style.removeProperty('--labl');scene.style.removeProperty('--labw');
+}
+// сменился вид (две колонки ↔ телефон) — батискаф сразу на своё место этого вида
+if(was!==side){const z=Math.max(zone,0);tgt.x=pos.x=A[z][0];tgt.y=pos.y=A[z][1];}
+// подсказка: под сценой, если там есть место, иначе внизу сцены поверх морского дна
+hint.textContent=side&&fine?'Наведи на любую глубину':'Нажми на любую глубину';
+hint.style.left=Math.round(SL+WV/2)+'px';
+hint.style.top=Math.round(VH-(ST+H)>=56?ST+H+12:ST+H-46)+'px';
+sub.style.width=(W*SWF)+'px';sub.style.height=(W*SWF*SAR)+'px';
+if((was!==side||wasP!==P)&&zone>=0)render(zone);   // рамку растянули или сузили через границу — текст нужного вида
+place();
+}
+// на телефоне карточка закрывает низ: вся сцена целиком уезжает вверх, чтобы выбранный этаж был над карточкой
+function place(){
+if(zone<0)return;
+let pan=0,ct=VH;
+if(!side&&open){const ch=card.offsetHeight;ct=VH-10-ch;pan=clamp(ST+A[zone][1]*H-(VH-ch-10)/2,0,ch+10);if(zone===0)pan=Math.min(pan,ST);}
+scene.style.transform=pan?`translateY(${-pan}px)`:'';
+// телефон: подпись чужого этажа, которая торчит из-под карточки или срезана верхним краем, прячем — обрубок читается как поломка
+labs.forEach((b,k)=>{const y=ST+b.offsetTop-pan;b.classList.toggle('under',!side&&open&&k!==zone&&(y+b.offsetHeight>ct-6||y<4));});
+more();
+}
+// телефон: текст не влез в карточку — низ карточки в тени, пока не долистаешь
+function more(){card.classList.toggle('more',!side&&open&&card.scrollHeight-card.clientHeight-card.scrollTop>6);}
+function setZone(i,show){
+if(i!==zone){zone=i;render(i);if(!tour){mark(i);light(i);}}
+if(show||side){open=true;card.classList.remove('hide');}
+place();
+}
+function go(i){
+if(i===zone&&lit===i&&vStarted[i])playV(i,true);
+tgt.x=A[i][0];tgt.y=A[i][1];setZone(i,true);
+}
+function unlock(){if(unlocked)return;unlocked=true;lights.forEach((L,i)=>{const v=L.v;if(!v.paused)return;const p=v.play();if(p)p.then(()=>{if(!want[i]){v.pause();try{v.currentTime=0;}catch(e){}}}).catch(()=>{});});}
+function touch(){unlock();stopTour();if(!used){used=true;hint.classList.add('gone');}}
+function bubble(x,y,big){
+const b=document.createElement('i'),s=(big?5:3)+Math.random()*(big?8:5);
+b.className='bub';b.style.cssText=`width:${s}px;height:${s}px;left:${x-s/2+Math.random()*8-4}px;top:${y-s/2}px;--d:${1.2+Math.random()*.8}s;--dx:${Math.random()*16-8}px`;
+bubs.appendChild(b);setTimeout(()=>b.remove(),2100);
+}
+function frame(t){
+const dt=Math.min(48,t-(last||t))/1000;last=t;
+const lz=tourZone>=0?tourZone:Math.max(zone,0);
+const k=reduce?1:1-Math.pow(.9,dt*60);
+const dx=tgt.x-pos.x,dy=tgt.y-pos.y;
+pos.x+=dx*k;pos.y+=dy*k;
+const moving=Math.hypot(dx*W,dy*H)>2.5;
+const arrived=Math.hypot((pos.x-A[lz][0])*W,(pos.y-A[lz][1])*H)<6;
+const bob=reduce?0:Math.sin(t/650)*H*.0035;
+const sw=W*SWF,sh=sw*SAR,px=pos.x*W,py=pos.y*H+bob;
+const left=px-sw/2,top=py-sh/2;
+sub.style.transform=`translate(${left}px,${top}px)`;
+art.style.transform=`scaleX(-1) rotate(${(reduce?0:Math.sin(t/900)*1.6)+clamp(dy*H*.12,-12,12)}deg)`;
+let tx=FOCUS[lz][0],ty=FOCUS[lz][1],kb=reduce?1:1-Math.pow(.9,dt*60);
+be.x+=(tx-be.x)*kb;be.y+=(ty-be.y)*kb;
+fb*=Math.pow(.92,dt*60);
+const lx=left+LAMP[0]*sw,ly=top+LAMP[1]*sh,ex=be.x*W,ey=be.y*H;
+let ddx=ex-lx,ddy=ey-ly;const L=Math.hypot(ddx,ddy)||1;ddx/=L;ddy/=L;
+const sx=1344/W,sy=1800/H,ax=lx*sx,ay=ly*sy,bx=ex*sx,by=ey*sy,nx=-ddy,ny=ddx,w1=L*.2*sx,w2=L*.42*sx;
+cone1.setAttribute('d',`M${ax.toFixed(1)} ${ay.toFixed(1)}L${(bx+nx*w1).toFixed(1)} ${(by+ny*w1).toFixed(1)}L${(bx-nx*w1).toFixed(1)} ${(by-ny*w1).toFixed(1)}Z`);
+cone2.setAttribute('d',`M${ax.toFixed(1)} ${ay.toFixed(1)}L${(bx+nx*w2).toFixed(1)} ${(by+ny*w2).toFixed(1)}L${(bx-nx*w2).toFixed(1)} ${(by-ny*w2).toFixed(1)}Z`);
+const Lf=Math.hypot(FOCUS[lz][0]*W-lx,FOCUS[lz][1]*H-ly),Lg=Math.min(L,Lf*1.05),gx=(lx+ddx*Lg)*sx,gy=(ly+ddy*Lg)*sy;
+for(const g of[gb1,gb2]){g.setAttribute('x1',ax.toFixed(1));g.setAttribute('y1',ay.toFixed(1));g.setAttribute('x2',gx.toFixed(1));g.setAttribute('y2',gy.toFixed(1));}
+flare.setAttribute('cx',ax.toFixed(1));flare.setAttribute('cy',ay.toFixed(1));
+flare.setAttribute('r',(34*(1+.35*fb)).toFixed(1));
+sub.classList.toggle('home',lz===0&&arrived&&!tour);
+if(!reduce&&pos.y>.25){const bx2=left+PROP[0]*sw,by2=top+PROP[1]*sh;
+if(moving&&t-lastB>80){lastB=t;bubble(bx2,by2,true);}
+else if(!moving&&t-lastB>1500){lastB=t;bubble(bx2,by2,false);setTimeout(()=>bubble(bx2,by2-6,false),180);}}
+if(lit>=0&&!tour&&!vStarted[lit]&&t-litAt>=300){vStarted[lit]=1;playV(lit);}
+requestAnimationFrame(frame);
+}
+function stopTour(){if(tour){clearTimeout(tour);tour=null;tourZone=-1;mark(zone);light(zone);}}
+function startTour(){
+if(reduce)return;
+const seq=[1,2,3,0];let n=0;
+const step=()=>{const i=seq[n++];tgt.x=A[i][0];tgt.y=A[i][1];tourZone=i;mark(i);light(i);
+if(n<seq.length)tour=setTimeout(step,1350);else tour=setTimeout(()=>{tour=null;tourZone=-1;mark(zone);light(zone);},700);};
+tour=setTimeout(step,450);
+}
+scene.addEventListener('pointermove',e=>{
+// наведение мышью — только на компьютере; в телефонном виде часть меняется только нажатием
+if(e.pointerType!=='mouse'||!side)return;
+touch();
+const r=world.getBoundingClientRect(),i=zoneOf((e.clientY-r.top)/H);
+if(i!==zone){tgt.x=A[i][0];tgt.y=A[i][1];}
+setZone(i,false);
+});
+scene.addEventListener('click',e=>{
+if(e.target.closest('.lab'))return;
+touch();
+const r=world.getBoundingClientRect(),i=zoneOf((e.clientY-r.top)/H);
+if(fine){if(i===zone)go(i);else setZone(i,true);}else go(i);
+});
+labs.forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();touch();go(+b.dataset.z);}));
+$('#x').addEventListener('click',()=>{open=false;card.classList.add('hide');place();});
+card.addEventListener('scroll',more,{passive:true});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();touch();go(clamp(Math.max(zone,0)+(e.key==='ArrowDown'?1:-1),0,3));}});
+new ResizeObserver(layout).observe(document.documentElement);
+for(let i=0;i<22;i++){const m=document.createElement('i'),s=1+Math.random()*1.8;m.className='mote';m.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;top:${27+Math.random()*70}%;--d:${14+Math.random()*12}s;--dl:${-Math.random()*20}s;--dx:${Math.random()*30-15}px;--o:${.25+Math.random()*.35}`;motes.appendChild(m);}
+layout();setZone(0,false);
+if(document.fonts)document.fonts.ready.then(layout);
+// промо: карта стоит посреди длинной страницы — проезд батискафа по этажам начинается, когда карта видна хотя бы наполовину,
+// а не при загрузке (иначе он проходит, пока человек читает верх страницы)
+let started=false,seen=!('IntersectionObserver' in window),toured=false;
+const tourIfSeen=()=>{if(started&&seen&&!toured){toured=true;if(!used){startTour();stage.dataset.tour='1';}}};
+if(!seen){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting&&e.intersectionRatio>=.5)){seen=true;io.disconnect();tourIfSeen();}},{threshold:[0,.5,1]});io.observe(stage);}
+const begin=()=>{if(started)return;started=true;ready=true;scene.classList.add('ready');stage.classList.add('ready');requestAnimationFrame(frame);tourIfSeen();};
+const imgs=['base.jpg','night.jpg'].map(src=>new Promise(r=>{const im=new Image();im.onload=im.onerror=r;im.src=src;}));
+Promise.all([...imgs,document.fonts?document.fonts.ready:0]).then(begin);setTimeout(begin,3000);
+scene.addEventListener('pointerdown',unlock,{once:true});
+}
+</script>
+</body>
+</html>
